@@ -173,6 +173,8 @@ footer{
     background-color: #ded6d0;
     padding: 20px;
     border-radius: 10px;
+    max-width: 1200px;
+    margin: 70px auto;
 }
 footer form{
     padding: 20px;
